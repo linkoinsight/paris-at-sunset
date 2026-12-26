@@ -10,7 +10,7 @@ It started from one sentence, said to [Windfall](https://github.com/linkoinsight
 
 > Build me a game where I can ride a bike through Paris at sunset
 
-That gave the first game. A second request asked for a version for the web that starts quickly and works on phones. Windfall worked on that one by itself for 3 hours and 46 minutes, and had it judged four times along the way by an AI that had not made it: 8.0, 8.3, 8.4 and 8.5 out of 10. It mended what was pointed out each time. No person has written any of the code. Only this page and the line about how it was made were put in afterwards.
+Windfall ran the job on Claude Opus 5.6, through the Claude Code that was already on the computer. That gave the first game. A second request asked for a version for the web that starts quickly and works on phones. Windfall worked on that one by itself for 3 hours and 46 minutes, and had it judged four times along the way by an AI that had not made it: 8.0, 8.3, 8.4 and 8.5 out of 10. It mended what was pointed out each time. No person has written any of the code. Only this page and the line about how it was made were put in afterwards.
 
 ## What is not perfect
 
