@@ -6,7 +6,7 @@
 
 ## How it was made
 
-It started from one sentence, said to [Windfall](https://github.com/linkoinsight/windfall), a free assistant for Windows:
+It started from one sentence, given to [Windfall](https://github.com/linkoinsight/windfall), a free assistant for Windows:
 
 > Build me a game where I can ride a bike through Paris at sunset
 
